@@ -1,0 +1,15 @@
+import streamlit as st
+
+st.title("Health Helper App 🏥💪")
+
+symptom = st.text_input("Enter your symptom:")
+
+if st.button("Get Info"):
+    if symptom:
+        st.write(f"You entered: {symptom}")
+        st.write("👉 (This is where AI will give health info)")
+    else:
+        st.write("Please enter a symptom first.")
+
+st.header("Daily Health Tip 💡")
+st.write("Drink water, move your body, and rest well.") 
